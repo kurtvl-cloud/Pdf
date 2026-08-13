@@ -7,6 +7,7 @@ picks the right one for the task) or explicitly by name.
 | Agent | What it's for | Connectors used |
 |-------|---------------|-----------------|
 | **financial-advisor** | Household financial reporting, budgeting, and guidance | Gmail, Google Drive |
+| **bill-watcher** | Heads-up on upcoming bills & subscription renewals before they charge | Gmail |
 | **research-assistant** | Sourced deep-dives combining the web and your own files | Web, Google Drive, Dropbox, Box |
 | **file-organizer** | Find, rename, and tidy files across cloud storage | Google Drive, Dropbox, Box |
 | **music-curator** | Build Spotify playlists that actually flow | Spotify |
@@ -28,6 +29,15 @@ picks the right one for the task) or explicitly by name.
   a figure or citation.
 - **Plan then confirm** — the file organizer proposes changes and gets approval
   before any batch move/rename/delete.
+
+## Note on Apple / Google Play subscriptions
+
+There's no direct Apple ID or App Store connection. Instead, `bill-watcher`
+reads the **receipt emails** Apple and Google Play send for every subscription
+renewal, so anything billed through them shows up as long as the receipt is in
+Gmail. A subscription paid directly to a merchant with no email receipt (or
+with alerts off) is the one blind spot — the agent flags when its view may be
+incomplete rather than implying it caught everything.
 
 ## Adding or tweaking an agent
 
